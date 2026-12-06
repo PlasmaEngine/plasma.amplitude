@@ -26,7 +26,7 @@ PluginInfo
 	string %RuntimePlugins{"plAmplitudeAudioPlugin"}
 	string %PackageDependencies{"Amplitude.dll", "Amplitude-LICENSE.txt"}
 	string %RequiredPlugins{"AudioSystem"}
-	string %ExclusiveFeatures{"Audio", "AudioSystemMiddleware"}
+	string %ExclusiveFeatures{"AudioEngine"}
 	string %EnabledInTemplates{}
 	string %PlasmaBuildTargetName{"AmplitudeAudioPlugin"}
 }

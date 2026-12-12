@@ -20,7 +20,7 @@
 #include <AmplitudeAudioPlugin/Resources/AudioControlCollectionResource.h>
 #include <AudioSystem/Core/AudioSystemData.h>
 
-typedef plComponentManager<class plAudioControlsComponent, plBlockStorageType::FreeList> plAudioControlsComponentManager;
+typedef plComponentManager<class plAudioControlsComponent> plAudioControlsComponentManager;
 
 /// \brief Component used to load and unload a set of audio controls.
 ///

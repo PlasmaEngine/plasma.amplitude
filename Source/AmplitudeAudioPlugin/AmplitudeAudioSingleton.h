@@ -164,5 +164,5 @@ private:
     SparkyStudios::Audio::Amplitude::AmObjectID m_uiInitSoundBank{SparkyStudios::Audio::Amplitude::kAmInvalidObjectId};
   };
 
-  plUniquePtr<Data> m_pData;
+  plAllocatorUniquePtr<Data> m_pData;
 };
